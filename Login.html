@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+     h1 {
+        text-align: center;
+        font-family: bold, 'Arial Narrow', Arial, sans-serif;
+        font-size: 30px;
+     }
+
+     .container {
+        width: 285px;
+        height: 240px;
+        text-align: center;
+        background-color: white;
+        border-radius: 5px;
+        padding: 80px;
+        margin: 100px auto;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+
+        
+        
+     }
+
+     .username-label {
+      padding-right: 210px;
+      font-family: Arial, Helvetica, sans-serif;
+     }
+
+     .password-label {
+      padding-right: 210px;
+      font-family: Arial, Helvetica, sans-serif;
+     }
+
+     button{
+      background-color: rgb(64, 64, 248);
+      border-radius: 10px;
+      width: 300px;
+      border: solid;
+      height: 30px;
+      color: white;
+     }
+
+    .inputpassword {
+      width: 288px;
+      height: 21px;
+    }
+
+    .inputuser {
+      width: 288px;
+      height: 21px;
+    }
+     
+
+     button:hover {
+       cursor: pointer;
+     }
+
+    </style>
+
+
+    
+</head>
+<body>
+
+  <form action="Dashboard.html" method="get">
+
+    <div class="container">
+      <h1>
+        Log in
+    </h1>
+
+    <div class="username-label">
+      <label for>Username</label>
+    </div>
+
+    <input class="inputuser" type="text" id="username" name="Username" required placeholder="Enter Username">
+
+     <br><br>
+
+    <div class="password-label">
+      <label for>Password</label>
+    </div>
+
+    <input class ="inputpassword" type="password" id="Password" name="Password" required placeholder="Enter password">
+
+    <br><br>
+
+    <button type='submit' value="Login">Login</button>
+
+    
+      <p>Dont have an account yet? <a href="Register.html">Register here</a></p>
+      
+   
+    </div>
+
+  </form>
+
+
+</body>
+</html>

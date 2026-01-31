@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .container {
+            text-align: center;
+            width: 340px;
+            height: 260px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            height: 400px;
+            margin: 100px auto;
+        }
+
+        .name {
+            padding: 2px;
+        }
+
+        .label {
+            padding: 5px;
+        }
+        
+        .header {
+            padding: 30px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <form action="Login.html">
+    
+   <div class="container">
+    <h2 class="header">
+        Register Page
+    </h2>
+    
+    <label class="label">Full Name</label>
+    <br>
+    <input class="name" type="text" id="fullname" required>
+    <br>
+
+    <label class="label">Username</label>
+    <br>
+    <input class="name" type="text" id="username" required>
+    <br>
+
+    <label class="label">Email</label>
+    <br>
+    <input class="name" type="email" id="email" required>
+    <br>
+
+    <label class="label">Password</label>
+    <br>
+    <input class="name" type="text" id="pass" required>
+    <br>
+
+    <label class="label">Confirm Password</label>
+    <br>
+    <input class="name" type="text" id="confirm_pass" required>
+    <br>
+
+    <br>
+
+    <a href="Login.html">
+    <input type="submit" value="Register">
+    </a>
+
+    <p>Already have an account? <a href="Login.html">Login here</a></p>
+ 
+   </div>
+   
+
+   </form>
+
+</body>
+</html>
